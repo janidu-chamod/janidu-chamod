@@ -70,4 +70,3 @@ def build_service():
         "reliability": "Design for failure, implement retries"
     }
     return principles
-'''
